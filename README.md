@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Shifna 👋
 
-<!--
-**shifnah-bit/shifnah-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Tech Student in Artificial Intelligence & Data Science**
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I'm passionate about Artificial Intelligence, Data Science, and software development. I'm continuously learning new technologies and building projects to strengthen my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Learning
+- Python
+- Machine Learning
+- Data Analytics
+- Git & GitHub
+
+## 🛠️ Skills
+- Python
+- C
+- SQL
+- HTML & CSS
+- Git
+- GitHub
+
+## 📂 Projects
+Here you'll find my academic, internship, and personal projects as I continue my learning journey.
+
+## 📫 Connect with Me
+- 📧 Email: **shifnapm526@gmail.com**
+- 💼 LinkedIn: *(www.linkedin.com/in/shifna-p-m-7a8818385)*
+
+---
+⭐ Thanks for visiting my profile!
